@@ -377,3 +377,6 @@ export type Authorization = {
 export type AssetIndex = {
   objects: Record<string, { hash: string; size: number }>;
 };
+
+// fuck tsc
+export {}
