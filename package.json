@@ -15,7 +15,7 @@
   "scripts": {
     "typecheck": "tsc --noEmit --composite false",
     "build": "pnpm build:esm && pnpm build:cjs",
-    "build:esm": "tsc -p tsconfig.esm.json",
+    "build:esm": "tsc -p tsconfig.esm.json --listEmittedFiles",
     "build:cjs": "tsc -p tsconfig.cjs.json",
     "prepare": "pnpm build",
     "script": "node scripts/index.ts",
