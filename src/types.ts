@@ -379,4 +379,4 @@ export type AssetIndex = {
 };
 
 // fuck tsc
-export {}
+void 0
