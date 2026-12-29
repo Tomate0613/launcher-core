@@ -17,7 +17,6 @@
     "rootDir": "./src",
 
     "isolatedModules": true,
-    "ignoreDeprecations": "6.0",
     "noUncheckedSideEffectImports": true,
     "moduleDetection": "force"
   },
